@@ -127,4 +127,4 @@
 - **Relatório Técnico Final:** [Clique aqui para visualizar](../Docs/treli%C3%A7a.png)
 - **5W2H:** [Clique aqui para visualizar](../Docs/treli%C3%A7a.png)
 - **Fotografias da Ponte Definitiva:** [Clique aqui para visualizar](../Docs/treli%C3%A7a.png)
-- **Vídeo final:** [Clique aqui para visualizar](../Docs/treli%C3%A7a.png)
+- **Vídeo final:** [Clique aqui para visualizar](https://youtu.be/8HMzozMGMtU)

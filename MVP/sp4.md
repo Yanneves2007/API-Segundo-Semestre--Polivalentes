@@ -143,9 +143,9 @@
 
 ## 📂 Anexos / Evidências
 
-- **Relatório Técnico Final:** [Clique aqui para visualizar](../Docs/treli%C3%A7a.png)
-- **5W2H:** [Clique aqui para visualizar](../Docs/treli%C3%A7a.png)
-- **Fotografias da Ponte Definitiva:** [Clique aqui para visualizar](../Docs/treli%C3%A7a.png)
+- **Relatório Técnico Final:** [Clique aqui para visualizar](../Docs/API_PONTE_ESTRUTURAL.docx.pdf)
+- **5W2H:** [Clique aqui para visualizar](../Docs/5w2h_4bi.png)
+- **Fotografias da Ponte Definitiva:** [Clique aqui para visualizar](../Docs/ponte_final.png)
 - **Vídeo final:** [Clique aqui para visualizar](https://youtu.be/8HMzozMGMtU)
 
 ---
